@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Opt-in VALORANT competitive stats Discord bot.">
+<title>VALORANT stats for Discord - Stats Companion</title><style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--mut:#666;--acc:#d6334f}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--fg:#eee;--mut:#aaa;--acc:#ff5a73}}
+body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px;background:var(--bg);color:var(--fg)}
+a{color:var(--acc)} h1,h2{line-height:1.25} nav{margin-bottom:24px;color:var(--mut)}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;background:var(--acc);color:#fff;text-decoration:none}
+.box{border:1px solid var(--mut);border-radius:8px;padding:12px 16px;margin:16px 0}
+footer{margin-top:40px;font-size:13px;color:var(--mut)}
+</style></head><body>
+<nav><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></nav>
+<h1>Stats Companion</h1>
+<p>A free Discord bot that shows VALORANT competitive stats for players who choose to link their Riot account.</p>
+
+<div class="box"><strong>Status:</strong> in development. Account linking through Riot Sign On (RSO) will be enabled once
+Riot Games approves the product. Until then the bot can be demonstrated with clearly labelled demo data.</div>
+<h2>How it works</h2>
+<ol>
+<li>Run <code>/link</code> in Discord and read the data-sharing notice.</li>
+<li>Sign in with <strong>Riot Sign On</strong>. The bot never sees your password.</li>
+<li>Use <code>/stats</code>, <code>/history</code> and the opt-in server <code>/leaderboard</code>.</li>
+</ol>
+<div class="box"><strong>Opt-in only.</strong> Nothing is shown about you until you link your account.
+Linking makes your Riot ID and recent competitive stats visible to other Discord users who run the bot's commands
+(you can switch to private with <code>/visibility</code>). Run <code>/unlink</code> at any time to delete all your data.</div>
+<h2>Commands</h2>
+<ul>
+<li><code>/stats</code> - K/D, ACS and win rate for your last 20 competitive matches</li>
+<li><code>/history</code> - your last 5 competitive matches</li>
+<li><code>/leaderboard join | leave | show</code> - opt-in server leaderboard</li>
+<li><code>/visibility</code>, <code>/unlink</code>, <code>/about</code></li>
+</ul>
+<p>The bot only uses the official Riot Games API. It does not show store or inventory data and does not read
+anything from the game client.</p>
+<footer>Stats Companion isn&#x27;t endorsed by Riot Games and doesn&#x27;t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</footer></body></html>
